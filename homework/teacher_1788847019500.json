@@ -1,9 +1,9 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-11-30T07:55:09.448Z",
+  "updatedAt": "2026-11-30T08:00:33.086Z",
   "students": [
     {
-      "linkId": "stu_fe7egydomx2z3i14",
+      "linkId": "stu_93b8he0umx2zafr2",
       "name": "박준서",
       "day": "월수금",
       "part": "1부",
@@ -762,7 +762,7 @@
         {
           "date": "2026-11-27",
           "content": "시험대비교재 1,2단원 6회차",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -969,7 +969,7 @@
         {
           "date": "2026-11-27",
           "content": "시험대비교재 1,2단원 6회차",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
