@@ -1,7 +1,22 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-11-28T02:53:06.050Z",
+  "updatedAt": "2026-11-30T07:55:09.448Z",
   "students": [
+    {
+      "linkId": "stu_fe7egydomx2z3i14",
+      "name": "박준서",
+      "day": "월수금",
+      "part": "1부",
+      "school": "다원초",
+      "records": [
+        {
+          "date": "2026-11-30",
+          "content": "1.1.1 2차학습, 1.1.2 개념학습",
+          "score": null,
+          "comment": ""
+        }
+      ]
+    },
     {
       "linkId": "stu_11k7s7g2mtwj0303",
       "name": "유호건",
@@ -198,6 +213,12 @@
         {
           "date": "2026-11-27",
           "content": "3,4단원 그린챌린지, TOMA 2차대비",
+          "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-11-30",
+          "content": "5.1.3 필수예제~2차학습",
           "score": null,
           "comment": ""
         }
@@ -381,6 +402,12 @@
         {
           "date": "2026-11-27",
           "content": "3,4단원 그린챌린지, TOMA 2차대비",
+          "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-11-30",
+          "content": "4.1.2 1차학습~2차학습, 4.2.1 필수예제",
           "score": null,
           "comment": ""
         }
@@ -528,6 +555,12 @@
         {
           "date": "2026-11-27",
           "content": "3,4단원 그린챌린지, TOMA 2차대비",
+          "score": "70",
+          "comment": "일부 안풀어져있음"
+        },
+        {
+          "date": "2026-11-30",
+          "content": "5.1.1 개념학습",
           "score": null,
           "comment": ""
         }
