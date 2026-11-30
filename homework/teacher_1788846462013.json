@@ -1,6 +1,6 @@
 {
   "teacherName": "장선영",
-  "updatedAt": "2026-11-30T07:09:56.128Z",
+  "updatedAt": "2026-11-30T12:24:15.061Z",
   "students": [
     {
       "linkId": "stu_8qsnztwfmttur04b",
@@ -2063,6 +2063,12 @@
           "content": "<과제>\nWEEKLY 공수1 320p 확인유제~변형문제\n마플교과서 유형편 공수1 320p까지",
           "score": null,
           "comment": ""
+        },
+        {
+          "date": "2026-11-30",
+          "content": "<과제>\nWEEKLY 공수1 328p~331p Basic,Normal (705, 709 제외)\n[공수1] Weekly 과제",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -2078,6 +2084,12 @@
           "content": "<과제>\nWEEKLY 공수1 320p 확인유제~변형문제\n마플교과서 유형편 공수1 320p까지",
           "score": null,
           "comment": ""
+        },
+        {
+          "date": "2026-11-30",
+          "content": "<과제>\nWEEKLY 공수1 328p~331p Basic,Normal (705, 709 제외)\n[공수1] Weekly 과제",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -2091,6 +2103,12 @@
         {
           "date": "2026-11-27",
           "content": "<과제>\nWEEKLY 공수1 320p 확인유제~변형문제\n마플교과서 유형편 공수1 320p까지",
+          "score": "50",
+          "comment": ""
+        },
+        {
+          "date": "2026-11-30",
+          "content": "<과제>\nWEEKLY 공수1 328p~331p Basic,Normal (705, 709 제외)\n[공수1] Weekly 과제",
           "score": null,
           "comment": ""
         }
@@ -2106,6 +2124,12 @@
         {
           "date": "2026-11-27",
           "content": "<과제>\nWEEKLY 공수1 320p 확인유제~변형문제\n마플교과서 유형편 공수1 320p까지",
+          "score": "50",
+          "comment": ""
+        },
+        {
+          "date": "2026-11-30",
+          "content": "<과제>\nWEEKLY 공수1 328p~331p Basic,Normal (705, 709 제외)\n[공수1] Weekly 과제",
           "score": null,
           "comment": ""
         }
