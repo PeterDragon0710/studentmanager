@@ -1,9 +1,9 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-11-30T09:55:30.674Z",
+  "updatedAt": "2026-11-30T10:03:19.848Z",
   "students": [
     {
-      "linkId": "stu_roaz89n9mx33e9yq",
+      "linkId": "stu_lazwfhlemx33obzc",
       "name": "박준서",
       "day": "월수금",
       "part": "1부",
@@ -2823,7 +2823,7 @@
         {
           "date": "2026-11-27",
           "content": "확률 프린트 풀어오기",
-          "score": null,
+          "score": "90",
           "comment": ""
         }
       ]
