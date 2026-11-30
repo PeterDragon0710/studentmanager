@@ -1,6 +1,6 @@
 {
   "teacherName": "안재우",
-  "updatedAt": "2026-11-30T07:54:04.492Z",
+  "updatedAt": "2026-11-30T07:55:41.203Z",
   "students": [
     {
       "linkId": "stu_lpymedwcmttq751b",
@@ -824,7 +824,7 @@
         },
         {
           "date": "2026-11-30",
-          "content": "학기평가 대비 프린트",
+          "content": "과제프린트(1~6단원 복습) / 학기평가 대비 프린트",
           "score": null,
           "comment": ""
         }
