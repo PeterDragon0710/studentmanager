@@ -1,9 +1,9 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-01T07:45:26.713Z",
+  "updatedAt": "2026-12-01T12:33:16.466Z",
   "students": [
     {
-      "linkId": "stu_dn3pcp08mx4e6v21",
+      "linkId": "stu_eiu08d4rmx4oh0he",
       "name": "박준서",
       "day": "월수금",
       "part": "1부",
@@ -1773,7 +1773,7 @@
       ]
     },
     {
-      "linkId": "stu_nju8d84fmx4e6v21",
+      "linkId": "stu_7s8skh8cmx4oh0he",
       "name": "김윤우A",
       "day": "화목토",
       "part": "1부",
@@ -1977,6 +1977,12 @@
         {
           "date": "2026-11-28",
           "content": "1,2단원 심화연습",
+          "score": "90",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-01",
+          "content": "3,4단원 심화연습",
           "score": null,
           "comment": ""
         }
@@ -2178,6 +2184,12 @@
         {
           "date": "2026-11-28",
           "content": "1,2단원 심화연습",
+          "score": "90",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-01",
+          "content": "3,4단원 심화연습",
           "score": null,
           "comment": ""
         }
@@ -2381,6 +2393,12 @@
           "content": "4단원 개념복습",
           "score": null,
           "comment": ""
+        },
+        {
+          "date": "2026-12-01",
+          "content": "1~4단원 개념 정리 (확실하게)",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -2568,6 +2586,12 @@
         {
           "date": "2026-11-28",
           "content": "1,2단원 심화연습",
+          "score": "90",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-01",
+          "content": "3,4단원 심화연습",
           "score": null,
           "comment": ""
         }
@@ -2745,6 +2769,12 @@
         {
           "date": "2026-11-28",
           "content": "4단원 개념복습",
+          "score": null,
+          "comment": ""
+        },
+        {
+          "date": "2026-12-01",
+          "content": "1~4단원 개념 정리 (확실하게)",
           "score": null,
           "comment": ""
         }
@@ -2943,7 +2973,7 @@
         {
           "date": "2026-11-26",
           "content": "피타고라스 활용 파트 마무리 지어오기",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -3054,7 +3084,7 @@
         {
           "date": "2026-11-26",
           "content": "시험대비교재 6회차",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
