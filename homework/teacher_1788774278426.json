@@ -1,6 +1,6 @@
 {
   "teacherName": "정용수",
-  "updatedAt": "2026-12-01T09:51:39.851Z",
+  "updatedAt": "2026-12-01T09:53:01.008Z",
   "students": [
     {
       "linkId": "stu_budn3pjimttn4ocr",
@@ -1187,6 +1187,12 @@
           "content": "4회차 끝까지 풀어오기",
           "score": "100",
           "comment": ""
+        },
+        {
+          "date": "2026-12-01",
+          "content": "5회차 5개 풀어오기/",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -1364,6 +1370,12 @@
           "content": "4회차 끝까지 풀어오기",
           "score": "70",
           "comment": "채점표시 안됨"
+        },
+        {
+          "date": "2026-12-01",
+          "content": "5회차 5개 풀어오기/",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -1534,6 +1546,12 @@
           "date": "2026-11-28",
           "content": "4회차 끝까지 풀어오기",
           "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-01",
+          "content": "5회차 5개 풀어오기/",
+          "score": null,
           "comment": ""
         }
       ]
@@ -1718,6 +1736,12 @@
           "content": "4회차 끝까지 풀어오기",
           "score": "100",
           "comment": ""
+        },
+        {
+          "date": "2026-12-01",
+          "content": "5회차 5개 풀어오기/",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -1900,6 +1924,12 @@
           "date": "2026-11-28",
           "content": "4회차 끝까지 풀어오기",
           "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-01",
+          "content": "5회차 5개 풀어오기/",
+          "score": null,
           "comment": ""
         }
       ]
