@@ -1,6 +1,6 @@
 {
   "teacherName": "정용수",
-  "updatedAt": "2026-12-03T06:14:42.124Z",
+  "updatedAt": "2026-12-03T08:02:17.818Z",
   "students": [
     {
       "linkId": "stu_budn3pjimttn4ocr",
@@ -1221,8 +1221,8 @@
         {
           "date": "2026-12-01",
           "content": "5회차 5개 풀어오기/실전 마저 풀어오기/",
-          "score": null,
-          "comment": ""
+          "score": "70",
+          "comment": "오답유사 안됨"
         }
       ]
     },
@@ -1404,7 +1404,7 @@
         {
           "date": "2026-12-01",
           "content": "5회차 5개 풀어오기/채점표시 다 해올 것/실전 마저 풀어오기/",
-          "score": null,
+          "score": "90",
           "comment": ""
         }
       ]
@@ -1581,7 +1581,7 @@
         {
           "date": "2026-12-01",
           "content": "5회차 5개 풀어오기/실전 마저 풀어오기/",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -1770,7 +1770,7 @@
         {
           "date": "2026-12-01",
           "content": "5회차 5개 풀어오기/실전 마저 풀어오기/",
-          "score": null,
+          "score": "90",
           "comment": ""
         }
       ]
@@ -1959,8 +1959,8 @@
         {
           "date": "2026-12-01",
           "content": "5회차 5개 풀어오기/실전 마저 풀어오기/",
-          "score": null,
-          "comment": ""
+          "score": "70",
+          "comment": "오답유사 안됨"
         }
       ]
     },
