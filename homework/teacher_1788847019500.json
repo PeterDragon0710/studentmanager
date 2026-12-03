@@ -1,9 +1,9 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-03T10:59:36.874Z",
+  "updatedAt": "2026-12-03T11:06:25.509Z",
   "students": [
     {
-      "linkId": "stu_pdj3kouomx7g09pm",
+      "linkId": "stu_0hjw7t1ymx7g910l",
       "name": "박준서",
       "day": "월수금",
       "part": "1부",
@@ -1833,7 +1833,7 @@
       ]
     },
     {
-      "linkId": "stu_54m9ppwkmx7g09pm",
+      "linkId": "stu_6kybc6ysmx7g910l",
       "name": "김윤우A",
       "day": "화목토",
       "part": "1부",
@@ -2477,6 +2477,12 @@
           "content": "1~4단원 개념 정리 (확실하게)",
           "score": "70",
           "comment": "개념숙지부족"
+        },
+        {
+          "date": "2026-12-03",
+          "content": "1,2단원 학교 프린트",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -2861,6 +2867,12 @@
           "content": "1~4단원 개념 정리 (확실하게)",
           "score": "70",
           "comment": "개념숙지부족"
+        },
+        {
+          "date": "2026-12-03",
+          "content": "1,2단원 학교 프린트",
+          "score": null,
+          "comment": ""
         }
       ]
     },
