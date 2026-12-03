@@ -1,9 +1,9 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-03T09:53:07.980Z",
+  "updatedAt": "2026-12-03T10:59:36.874Z",
   "students": [
     {
-      "linkId": "stu_p0la978bmx7dmrv0",
+      "linkId": "stu_pdj3kouomx7g09pm",
       "name": "박준서",
       "day": "월수금",
       "part": "1부",
@@ -1833,7 +1833,7 @@
       ]
     },
     {
-      "linkId": "stu_0f4flk4xmx7dmrv0",
+      "linkId": "stu_54m9ppwkmx7g09pm",
       "name": "김윤우A",
       "day": "화목토",
       "part": "1부",
@@ -2051,6 +2051,12 @@
           "content": "3,4단원 심화연습",
           "score": "100",
           "comment": ""
+        },
+        {
+          "date": "2026-12-03",
+          "content": "xx",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -2257,6 +2263,12 @@
           "date": "2026-12-01",
           "content": "3,4단원 심화연습",
           "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-03",
+          "content": "2-2, 3-2 보충프린트",
+          "score": null,
           "comment": ""
         }
       ]
@@ -2660,6 +2672,12 @@
           "content": "3,4단원 심화연습",
           "score": "100",
           "comment": ""
+        },
+        {
+          "date": "2026-12-03",
+          "content": "2-1, 2-2, 3-1 실전1회",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -3045,7 +3063,7 @@
         {
           "date": "2026-12-01",
           "content": "경우의 수 개념공부, 개념교재 경우의수만 풀어오기",
-          "score": null,
+          "score": "80",
           "comment": ""
         }
       ]
@@ -3162,7 +3180,7 @@
         {
           "date": "2026-12-01",
           "content": "실전1회 경우의수 풀어오기",
-          "score": null,
+          "score": "80",
           "comment": ""
         }
       ]
@@ -3201,7 +3219,7 @@
         {
           "date": "2026-11-26",
           "content": "삼각형의 무게중심~피타고라스의 정리 유형문제 풀어오기",
-          "score": null,
+          "score": "90",
           "comment": ""
         }
       ]
