@@ -1,6 +1,6 @@
 {
   "teacherName": "정용수",
-  "updatedAt": "2026-12-02T09:54:42.351Z",
+  "updatedAt": "2026-12-03T06:13:30.244Z",
   "students": [
     {
       "linkId": "stu_budn3pjimttn4ocr",
@@ -2333,6 +2333,12 @@
           "content": "공통수학 연습프린트 유형별 2문제씩",
           "score": "과제안함",
           "comment": "아예 안됨."
+        },
+        {
+          "date": "2026-12-03",
+          "content": "공통수학 프린트 나머지 모든 문제 풀어오기",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -2353,6 +2359,12 @@
           "date": "2026-11-26",
           "content": "공통수학 연습프린트 유형별 2문제씩",
           "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-01",
+          "content": "공통수학 프린트 나머지 모든 문제 풀어오기",
+          "score": null,
           "comment": ""
         }
       ]
