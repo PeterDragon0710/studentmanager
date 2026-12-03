@@ -1,6 +1,6 @@
 {
   "teacherName": "정용수",
-  "updatedAt": "2026-12-03T06:13:30.244Z",
+  "updatedAt": "2026-12-03T06:14:42.124Z",
   "students": [
     {
       "linkId": "stu_budn3pjimttn4ocr",
@@ -2335,7 +2335,7 @@
           "comment": "아예 안됨."
         },
         {
-          "date": "2026-12-03",
+          "date": "2026-12-01",
           "content": "공통수학 프린트 나머지 모든 문제 풀어오기",
           "score": null,
           "comment": ""
