@@ -1,9 +1,9 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-03T11:06:25.509Z",
+  "updatedAt": "2026-12-03T12:57:44.374Z",
   "students": [
     {
-      "linkId": "stu_0hjw7t1ymx7g910l",
+      "linkId": "stu_jzvb5jl4mx7k86gm",
       "name": "박준서",
       "day": "월수금",
       "part": "1부",
@@ -1833,7 +1833,7 @@
       ]
     },
     {
-      "linkId": "stu_6kybc6ysmx7g910l",
+      "linkId": "stu_8cqmo0nmmx7k86gm",
       "name": "김윤우A",
       "day": "화목토",
       "part": "1부",
@@ -3077,6 +3077,12 @@
           "content": "경우의 수 개념공부, 개념교재 경우의수만 풀어오기",
           "score": "80",
           "comment": ""
+        },
+        {
+          "date": "2026-12-03",
+          "content": "L!교재 경우의수 다풀어오기",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -3194,6 +3200,12 @@
           "content": "실전1회 경우의수 풀어오기",
           "score": "80",
           "comment": ""
+        },
+        {
+          "date": "2026-12-03",
+          "content": "실전 1회 확률 풀어오기",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -3232,6 +3244,12 @@
           "date": "2026-11-26",
           "content": "삼각형의 무게중심~피타고라스의 정리 유형문제 풀어오기",
           "score": "90",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-03",
+          "content": "경우의수 중단원마무리 전까지 풀어오기",
+          "score": null,
           "comment": ""
         }
       ]
