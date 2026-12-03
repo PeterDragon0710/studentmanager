@@ -1,9 +1,9 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-03T07:50:58.698Z",
+  "updatedAt": "2026-12-03T09:53:07.980Z",
   "students": [
     {
-      "linkId": "stu_y313q0gemx799oju",
+      "linkId": "stu_p0la978bmx7dmrv0",
       "name": "박준서",
       "day": "월수금",
       "part": "1부",
@@ -1145,7 +1145,7 @@
         },
         {
           "date": "2026-12-03",
-          "content": "5.2.2 개념학습, 개념유형",
+          "content": "5.2.2 개념학습, 개념유형, 필수예제",
           "score": null,
           "comment": ""
         }
@@ -1826,14 +1826,14 @@
         },
         {
           "date": "2026-12-03",
-          "content": "2단원평가대비",
+          "content": "2단원평가대비, 2.2.2 마무리",
           "score": null,
           "comment": ""
         }
       ]
     },
     {
-      "linkId": "stu_gh38vuzkmx799oju",
+      "linkId": "stu_0f4flk4xmx7dmrv0",
       "name": "김윤우A",
       "day": "화목토",
       "part": "1부",
@@ -2049,7 +2049,7 @@
         {
           "date": "2026-12-01",
           "content": "3,4단원 심화연습",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -2256,7 +2256,7 @@
         {
           "date": "2026-12-01",
           "content": "3,4단원 심화연습",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -2463,8 +2463,8 @@
         {
           "date": "2026-12-01",
           "content": "1~4단원 개념 정리 (확실하게)",
-          "score": null,
-          "comment": ""
+          "score": "70",
+          "comment": "개념숙지부족"
         }
       ]
     },
@@ -2658,7 +2658,7 @@
         {
           "date": "2026-12-01",
           "content": "3,4단원 심화연습",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -2841,8 +2841,8 @@
         {
           "date": "2026-12-01",
           "content": "1~4단원 개념 정리 (확실하게)",
-          "score": null,
-          "comment": ""
+          "score": "70",
+          "comment": "개념숙지부족"
         }
       ]
     },
