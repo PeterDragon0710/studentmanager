@@ -1,6 +1,6 @@
 {
   "teacherName": "정용수",
-  "updatedAt": "2026-12-03T08:02:17.818Z",
+  "updatedAt": "2026-12-03T09:56:01.263Z",
   "students": [
     {
       "linkId": "stu_budn3pjimttn4ocr",
@@ -1223,6 +1223,12 @@
           "content": "5회차 5개 풀어오기/실전 마저 풀어오기/",
           "score": "70",
           "comment": "오답유사 안됨"
+        },
+        {
+          "date": "2026-12-03",
+          "content": "5회차 전부/실전1회 나머지",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -1406,6 +1412,27 @@
           "content": "5회차 5개 풀어오기/채점표시 다 해올 것/실전 마저 풀어오기/",
           "score": "90",
           "comment": ""
+        },
+        {
+          "date": "2026-12-03",
+          "content": "5회차 전부/실전1회 나머지",
+          "score": null,
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "linkId": "stu_rg0ccolwmx7dq6ay",
+      "name": "박채민",
+      "day": "화목토",
+      "part": "2부",
+      "school": "다원중",
+      "records": [
+        {
+          "date": "2026-12-03",
+          "content": "실전 1회 앞쪽 안되어있는 것 2개 풀어오기/",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -1582,6 +1609,12 @@
           "date": "2026-12-01",
           "content": "5회차 5개 풀어오기/실전 마저 풀어오기/",
           "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-03",
+          "content": "5회차 전부/실전1회 나머지",
+          "score": null,
           "comment": ""
         }
       ]
@@ -1772,6 +1805,12 @@
           "content": "5회차 5개 풀어오기/실전 마저 풀어오기/",
           "score": "90",
           "comment": ""
+        },
+        {
+          "date": "2026-12-03",
+          "content": "5회차 전부/실전1회 나머지",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -1961,6 +2000,12 @@
           "content": "5회차 5개 풀어오기/실전 마저 풀어오기/",
           "score": "70",
           "comment": "오답유사 안됨"
+        },
+        {
+          "date": "2026-12-03",
+          "content": "5회차 전부/실전1회 나머지",
+          "score": null,
+          "comment": ""
         }
       ]
     },
