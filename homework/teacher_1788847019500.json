@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-04T11:41:13.193Z",
+  "updatedAt": "2026-12-04T13:00:19.844Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -1875,7 +1875,7 @@
       ]
     },
     {
-      "linkId": "stu_ywoqbttimx8wxmjt",
+      "linkId": "stu_ka8s23xxmx8zrd38",
       "name": "김윤우A",
       "day": "화목토",
       "part": "1부",
@@ -3050,6 +3050,12 @@
           "content": "1회차,2회차, 2단원 프린트 풀어오기",
           "score": "70",
           "comment": "해왔으나 미지참"
+        },
+        {
+          "date": "2026-12-04",
+          "content": "2단원프린트 가져오기",
+          "score": null,
+          "comment": ""
         }
       ]
     },
