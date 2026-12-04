@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-04T07:56:24.788Z",
+  "updatedAt": "2026-12-04T09:08:30.552Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -812,6 +812,12 @@
           "content": "원과 부채꼴, 정다면체 풀어오기",
           "score": "100",
           "comment": ""
+        },
+        {
+          "date": "2026-12-02",
+          "content": "2-2, 3-1 파트 추가문제 풀어오기",
+          "score": "100",
+          "comment": ""
         }
       ]
     },
@@ -1023,6 +1029,12 @@
         {
           "date": "2026-11-30",
           "content": "원과 부채꼴, 정다면체 풀어오기",
+          "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-02",
+          "content": "2-2파트 추가문제 풀어오기",
           "score": "100",
           "comment": ""
         }
@@ -1851,7 +1863,7 @@
       ]
     },
     {
-      "linkId": "stu_xryhngv5mx8owitw",
+      "linkId": "stu_51jeo1apmx8rh8m0",
       "name": "김윤우A",
       "day": "화목토",
       "part": "1부",
