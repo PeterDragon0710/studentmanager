@@ -1,6 +1,6 @@
 {
   "teacherName": "정용수",
-  "updatedAt": "2026-12-04T09:36:35.258Z",
+  "updatedAt": "2026-12-04T12:50:48.572Z",
   "students": [
     {
       "linkId": "stu_budn3pjimttn4ocr",
@@ -2111,6 +2111,12 @@
           "content": "7회차 풀어오기",
           "score": null,
           "comment": ""
+        },
+        {
+          "date": "2026-12-04",
+          "content": "8회차 풀어오기",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -2172,6 +2178,12 @@
         {
           "date": "2026-11-30",
           "content": "7회차 풀어오기",
+          "score": null,
+          "comment": ""
+        },
+        {
+          "date": "2026-12-04",
+          "content": "8회차 풀어오기",
           "score": null,
           "comment": ""
         }
@@ -2249,6 +2261,12 @@
           "content": "7회차 풀어오기",
           "score": null,
           "comment": ""
+        },
+        {
+          "date": "2026-12-04",
+          "content": "8회차 풀어오기",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -2318,6 +2336,12 @@
           "content": "7회차 풀어오기",
           "score": null,
           "comment": ""
+        },
+        {
+          "date": "2026-12-04",
+          "content": "8회차 풀어오기",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -2385,6 +2409,12 @@
         {
           "date": "2026-11-30",
           "content": "7회차 풀어오기",
+          "score": null,
+          "comment": ""
+        },
+        {
+          "date": "2026-12-04",
+          "content": "8회차 풀어오기",
           "score": null,
           "comment": ""
         }
