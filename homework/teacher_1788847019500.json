@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-05T02:10:40.554Z",
+  "updatedAt": "2026-12-05T05:02:05.902Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -1875,7 +1875,7 @@
       ]
     },
     {
-      "linkId": "stu_niywhkmlmx9rzq22",
+      "linkId": "stu_1irs0nqqmx9y47da",
       "name": "김윤우A",
       "day": "화목토",
       "part": "1부",
@@ -2747,7 +2747,7 @@
         },
         {
           "date": "2026-12-05",
-          "content": "3-2, 4-1 풀어오기",
+          "content": "3-2, 1,2,3단원 프린트 질문만들어오기.",
           "score": null,
           "comment": ""
         }
