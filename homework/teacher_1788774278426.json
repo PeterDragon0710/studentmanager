@@ -1,6 +1,6 @@
 {
   "teacherName": "정용수",
-  "updatedAt": "2026-12-05T00:50:39.842Z",
+  "updatedAt": "2026-12-05T00:53:02.918Z",
   "students": [
     {
       "linkId": "stu_budn3pjimttn4ocr",
@@ -1446,8 +1446,8 @@
         {
           "date": "2026-12-03",
           "content": "5회차 전부/실전1회 나머지",
-          "score": null,
-          "comment": ""
+          "score": "70",
+          "comment": "과제 일부 안됨."
         }
       ]
     },
