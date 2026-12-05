@@ -1,6 +1,6 @@
 {
   "teacherName": "정용수",
-  "updatedAt": "2026-12-04T12:51:46.558Z",
+  "updatedAt": "2026-12-05T00:50:39.842Z",
   "students": [
     {
       "linkId": "stu_budn3pjimttn4ocr",
@@ -1257,7 +1257,7 @@
         {
           "date": "2026-12-03",
           "content": "5회차 전부/실전1회 나머지",
-          "score": null,
+          "score": "90",
           "comment": ""
         }
       ]
@@ -1461,7 +1461,7 @@
         {
           "date": "2026-12-03",
           "content": "실전 1회 앞쪽 안되어있는 것 2개 풀어오기/",
-          "score": null,
+          "score": "80",
           "comment": ""
         }
       ]
@@ -1644,8 +1644,8 @@
         {
           "date": "2026-12-03",
           "content": "5회차 전부/실전1회 나머지",
-          "score": null,
-          "comment": ""
+          "score": "60",
+          "comment": "4,5회차가 아닌 다른걸 품."
         }
       ]
     },
@@ -1839,8 +1839,8 @@
         {
           "date": "2026-12-03",
           "content": "5회차 전부/실전1회 나머지",
-          "score": null,
-          "comment": ""
+          "score": "80",
+          "comment": "오답유사 일부 안됨"
         }
       ]
     },
@@ -2034,8 +2034,8 @@
         {
           "date": "2026-12-03",
           "content": "5회차 전부/실전1회 나머지",
-          "score": null,
-          "comment": ""
+          "score": "60",
+          "comment": "채점 안됨"
         }
       ]
     },
