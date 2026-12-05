@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-05T01:06:44.149Z",
+  "updatedAt": "2026-12-05T02:05:32.206Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -1875,7 +1875,7 @@
       ]
     },
     {
-      "linkId": "stu_8juv8dxrmx9ppiyd",
+      "linkId": "stu_w8gpizf1mx9rt57y",
       "name": "김윤우A",
       "day": "화목토",
       "part": "1부",
@@ -2099,6 +2099,12 @@
           "content": "xx",
           "score": "100",
           "comment": ""
+        },
+        {
+          "date": "2026-12-05",
+          "content": "30문제 풀어오기",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -2312,6 +2318,12 @@
           "content": "2-2, 3-2 보충프린트",
           "score": "70",
           "comment": "3-2 안풀어져있음"
+        },
+        {
+          "date": "2026-12-05",
+          "content": "실전2회 2-2,3-2 풀어오기",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -2525,6 +2537,12 @@
           "content": "1,2단원 학교 프린트",
           "score": "80",
           "comment": ""
+        },
+        {
+          "date": "2026-12-05",
+          "content": "1,2단원 질문 만들어오기, 1~2단원 그린챌린지",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -2726,6 +2744,12 @@
           "content": "2-1, 2-2, 3-1 실전1회",
           "score": "70",
           "comment": "3-1 안풀림"
+        },
+        {
+          "date": "2026-12-05",
+          "content": "3-2, 4-1 풀어오기",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -2914,6 +2938,12 @@
           "date": "2026-12-03",
           "content": "1,2단원 학교 프린트",
           "score": "80",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-05",
+          "content": "1,2단원 질문 만들어오기",
+          "score": null,
           "comment": ""
         }
       ]
