@@ -1,6 +1,6 @@
 {
   "teacherName": "정용수",
-  "updatedAt": "2026-12-07T08:00:13.681Z",
+  "updatedAt": "2026-12-07T08:04:45.539Z",
   "students": [
     {
       "linkId": "stu_budn3pjimttn4ocr",
@@ -222,7 +222,7 @@
         {
           "date": "2026-12-04",
           "content": "6회차 끝까지",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -447,7 +447,7 @@
         {
           "date": "2026-12-04",
           "content": "6회차 끝까지",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -678,7 +678,7 @@
         {
           "date": "2026-12-04",
           "content": "6회차 끝까지",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -897,7 +897,7 @@
         {
           "date": "2026-12-04",
           "content": "6회차 끝까지",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -1074,7 +1074,7 @@
         {
           "date": "2026-12-04",
           "content": "6회차 끝까지",
-          "score": null,
+          "score": "60",
           "comment": ""
         }
       ]
