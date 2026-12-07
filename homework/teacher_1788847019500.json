@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-07T06:25:16.401Z",
+  "updatedAt": "2026-12-07T06:46:32.331Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -438,7 +438,7 @@
         {
           "date": "2026-12-02",
           "content": "4단원 마무리",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -1875,7 +1875,7 @@
       ]
     },
     {
-      "linkId": "stu_rn8wf7bwmxcvxjbr",
+      "linkId": "stu_1enjrd0omxcwq7wr",
       "name": "김윤우A",
       "day": "화목토",
       "part": "1부",
