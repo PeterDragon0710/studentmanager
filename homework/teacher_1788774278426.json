@@ -1,6 +1,6 @@
 {
   "teacherName": "정용수",
-  "updatedAt": "2026-12-07T08:10:37.118Z",
+  "updatedAt": "2026-12-07T09:54:02.635Z",
   "students": [
     {
       "linkId": "stu_budn3pjimttn4ocr",
@@ -223,6 +223,12 @@
           "date": "2026-12-04",
           "content": "6회차 끝까지",
           "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-07",
+          "content": "7회차 5개 풀어오기",
+          "score": null,
           "comment": ""
         }
       ]
@@ -448,6 +454,12 @@
           "date": "2026-12-04",
           "content": "6회차 끝까지",
           "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-07",
+          "content": "7회차 5개 풀어오기",
+          "score": null,
           "comment": ""
         }
       ]
@@ -680,6 +692,12 @@
           "content": "6회차 끝까지",
           "score": "100",
           "comment": ""
+        },
+        {
+          "date": "2026-12-07",
+          "content": "7회차 5개 풀어오기",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -899,6 +917,12 @@
           "content": "6회차 끝까지",
           "score": "100",
           "comment": ""
+        },
+        {
+          "date": "2026-12-07",
+          "content": "7회차 5개 풀어오기",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -1076,6 +1100,12 @@
           "content": "6회차 끝까지",
           "score": "60",
           "comment": "과제 미흡"
+        },
+        {
+          "date": "2026-12-07",
+          "content": "7회차 5개 풀어오기",
+          "score": null,
+          "comment": ""
         }
       ]
     },
