@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-07T09:59:50.712Z",
+  "updatedAt": "2026-12-07T10:04:51.516Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -1911,7 +1911,7 @@
       ]
     },
     {
-      "linkId": "stu_5w65yv1cmxd3mse0",
+      "linkId": "stu_90v2h4unmxd3nzg4",
       "name": "김윤우A",
       "day": "화목토",
       "part": "1부",
@@ -3120,7 +3120,7 @@
         {
           "date": "2026-12-04",
           "content": "2단원프린트 가져오기",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
