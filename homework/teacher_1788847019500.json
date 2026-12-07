@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-07T09:54:45.913Z",
+  "updatedAt": "2026-12-07T09:59:50.712Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -848,6 +848,12 @@
           "content": "자습",
           "score": "100",
           "comment": ""
+        },
+        {
+          "date": "2026-12-07",
+          "content": "프린트50문제",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -1072,6 +1078,12 @@
           "date": "2026-12-04",
           "content": "실전1회 상대도수 풀어오기, 4-1 추가문제 풀어오기",
           "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-07",
+          "content": "프린트50문제",
+          "score": null,
           "comment": ""
         }
       ]
@@ -1899,7 +1911,7 @@
       ]
     },
     {
-      "linkId": "stu_jar7pf4amxd3g99m",
+      "linkId": "stu_5w65yv1cmxd3mse0",
       "name": "김윤우A",
       "day": "화목토",
       "part": "1부",
