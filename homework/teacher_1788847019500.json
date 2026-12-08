@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-08T08:01:15.333Z",
+  "updatedAt": "2026-12-08T08:14:04.332Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -2400,8 +2400,8 @@
         {
           "date": "2026-12-05",
           "content": "실전2회 2-2,3-2 풀어오기",
-          "score": null,
-          "comment": ""
+          "score": "과제안함",
+          "comment": "과제 확인 안함."
         }
       ]
     },
@@ -2826,8 +2826,8 @@
         {
           "date": "2026-12-05",
           "content": "3-2, 1,2,3단원 프린트 질문만들어오기.",
-          "score": null,
-          "comment": ""
+          "score": "60",
+          "comment": "3-2 미흡"
         }
       ]
     },
