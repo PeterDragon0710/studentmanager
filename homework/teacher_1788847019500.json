@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-08T08:14:04.332Z",
+  "updatedAt": "2026-12-08T10:00:31.324Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -2183,6 +2183,12 @@
           "content": "30문제 풀어오기",
           "score": null,
           "comment": ""
+        },
+        {
+          "date": "2026-12-08",
+          "content": "x",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -2402,6 +2408,12 @@
           "content": "실전2회 2-2,3-2 풀어오기",
           "score": "과제안함",
           "comment": "과제 확인 안함."
+        },
+        {
+          "date": "2026-12-08",
+          "content": "3-2 마무리",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -2619,6 +2631,12 @@
         {
           "date": "2026-12-05",
           "content": "1,2단원 질문 만들어오기, 1~2단원 그린챌린지",
+          "score": "80",
+          "comment": "프린트 미지참"
+        },
+        {
+          "date": "2026-12-08",
+          "content": "프린트, 교과서 질문 만들기",
           "score": null,
           "comment": ""
         }
@@ -2828,6 +2846,12 @@
           "content": "3-2, 1,2,3단원 프린트 질문만들어오기.",
           "score": "60",
           "comment": "3-2 미흡"
+        },
+        {
+          "date": "2026-12-08",
+          "content": "프린트, 교과서 질문 만들기",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -3021,6 +3045,12 @@
         {
           "date": "2026-12-05",
           "content": "1,2단원 질문 만들어오기",
+          "score": "80",
+          "comment": "프린트 미지참"
+        },
+        {
+          "date": "2026-12-08",
+          "content": "프린트, 교과서 질문 만들기",
           "score": null,
           "comment": ""
         }
