@@ -1,6 +1,6 @@
 {
   "teacherName": "장선영",
-  "updatedAt": "2026-12-08T07:02:55.984Z",
+  "updatedAt": "2026-12-08T07:11:07.496Z",
   "students": [
     {
       "linkId": "stu_8qsnztwfmttur04b",
@@ -1991,7 +1991,7 @@
         },
         {
           "date": "2026-12-08",
-          "content": "<진도>",
+          "content": "<진도>\n1-1 L2 2.3.1 필수~1차\n1-1 L2 2.1.3~2.1.4 학습지",
           "score": null,
           "comment": ""
         }
