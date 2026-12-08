@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-08T07:25:05.041Z",
+  "updatedAt": "2026-12-08T07:31:17.338Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -1926,7 +1926,7 @@
         {
           "date": "2026-12-03",
           "content": "1단원 연습프린트, 1.1.3 마무리",
-          "score": "과제안함",
+          "score": "40",
           "comment": "미루다가 안했다고 함."
         }
       ]
