@@ -1,6 +1,6 @@
 {
   "teacherName": "정용수",
-  "updatedAt": "2026-12-08T08:02:09.462Z",
+  "updatedAt": "2026-12-08T08:05:23.390Z",
   "students": [
     {
       "linkId": "stu_budn3pjimttn4ocr",
@@ -1293,7 +1293,7 @@
         {
           "date": "2026-12-05",
           "content": "6회차 5개",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -1482,7 +1482,7 @@
         {
           "date": "2026-12-03",
           "content": "5회차 전부/실전1회 나머지",
-          "score": "70",
+          "score": "과제안함",
           "comment": "과제 일부 안됨."
         }
       ]
@@ -1692,7 +1692,7 @@
         {
           "date": "2026-12-05",
           "content": "6회차 5개",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -1893,7 +1893,7 @@
         {
           "date": "2026-12-05",
           "content": "6회차 5개",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -2094,7 +2094,7 @@
         {
           "date": "2026-12-05",
           "content": "6회차 5개",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
