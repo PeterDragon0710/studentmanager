@@ -1,6 +1,6 @@
 {
   "teacherName": "장선영",
-  "updatedAt": "2026-12-08T07:59:44.285Z",
+  "updatedAt": "2026-12-08T08:01:16.373Z",
   "students": [
     {
       "linkId": "stu_8qsnztwfmttur04b",
@@ -2358,6 +2358,12 @@
         {
           "date": "2026-12-04",
           "content": "<진도>\n1-1 2.1.3 필수~2차\n\n<과제>\n1-1 L2 2.1.3 2차\n1-1 개념 2.1.4~2.2.1 개념영상 및 개념유형",
+          "score": null,
+          "comment": ""
+        },
+        {
+          "date": "2026-12-08",
+          "content": "<진도>\n1-1 L2 2.1.4~2.2.1 필수~2차",
           "score": null,
           "comment": ""
         }
