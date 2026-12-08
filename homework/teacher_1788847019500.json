@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-08T06:56:07.221Z",
+  "updatedAt": "2026-12-08T06:57:21.063Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -1599,7 +1599,7 @@
         {
           "date": "2026-12-03",
           "content": "3~5단원 그린챌린지, 6.1.1 2차학습까지, 6.1.2 개념학습",
-          "score": null,
+          "score": "90",
           "comment": ""
         }
       ]
