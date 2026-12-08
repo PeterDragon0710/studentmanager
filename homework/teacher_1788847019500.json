@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-08T10:04:58.388Z",
+  "updatedAt": "2026-12-08T12:56:13.742Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -3273,6 +3273,12 @@
         {
           "date": "2026-12-03",
           "content": "L1교재 경우의수 다풀어오기",
+          "score": "90",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-08",
+          "content": "2-2 교재 둘다 마무리",
           "score": null,
           "comment": ""
         }
@@ -3441,6 +3447,12 @@
         {
           "date": "2026-12-03",
           "content": "경우의수 중단원마무리 전까지 풀어오기",
+          "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-08",
+          "content": "중단원마무리 문제 마무리",
           "score": null,
           "comment": ""
         }
