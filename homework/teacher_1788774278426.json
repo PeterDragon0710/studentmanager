@@ -1,6 +1,6 @@
 {
   "teacherName": "정용수",
-  "updatedAt": "2026-12-09T05:31:15.068Z",
+  "updatedAt": "2026-12-09T05:32:27.148Z",
   "students": [
     {
       "linkId": "stu_budn3pjimttn4ocr",
@@ -228,12 +228,6 @@
         {
           "date": "2026-12-07",
           "content": "7회차 5개 풀어오기",
-          "score": null,
-          "comment": ""
-        },
-        {
-          "date": "2026-12-09",
-          "content": "랄라랄",
           "score": null,
           "comment": ""
         }
