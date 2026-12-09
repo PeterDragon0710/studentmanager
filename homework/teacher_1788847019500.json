@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-09T08:01:47.659Z",
+  "updatedAt": "2026-12-09T09:56:39.585Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -878,6 +878,12 @@
           "content": "프린트50문제",
           "score": "100",
           "comment": ""
+        },
+        {
+          "date": "2026-12-09",
+          "content": "프린트",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -1108,6 +1114,12 @@
           "date": "2026-12-07",
           "content": "프린트50문제",
           "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-09",
+          "content": "프린트",
+          "score": null,
           "comment": ""
         }
       ]
