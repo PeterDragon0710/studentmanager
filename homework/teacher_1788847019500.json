@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-10T10:47:05.417Z",
+  "updatedAt": "2026-12-10T10:48:40.669Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -2267,6 +2267,12 @@
           "content": "x",
           "score": "100",
           "comment": ""
+        },
+        {
+          "date": "2026-12-10",
+          "content": "x",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -2491,6 +2497,12 @@
           "date": "2026-12-08",
           "content": "3-2 마무리",
           "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-10",
+          "content": "프린트 다 풀어오기",
+          "score": null,
           "comment": ""
         }
       ]
@@ -2717,6 +2729,12 @@
           "content": "프린트, 교과서 질문 만들기",
           "score": "100",
           "comment": ""
+        },
+        {
+          "date": "2026-12-10",
+          "content": "x",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -2930,6 +2948,12 @@
           "content": "프린트, 교과서 질문 만들기",
           "score": "100",
           "comment": ""
+        },
+        {
+          "date": "2026-12-10",
+          "content": "x",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -3130,6 +3154,12 @@
           "date": "2026-12-08",
           "content": "프린트, 교과서 질문 만들기",
           "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-10",
+          "content": "x",
+          "score": null,
           "comment": ""
         }
       ]
