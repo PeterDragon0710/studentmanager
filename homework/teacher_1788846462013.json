@@ -1,6 +1,6 @@
 {
   "teacherName": "장선영",
-  "updatedAt": "2026-12-10T06:59:57.375Z",
+  "updatedAt": "2026-12-10T07:09:31.623Z",
   "students": [
     {
       "linkId": "stu_8qsnztwfmttur04b",
@@ -2436,6 +2436,12 @@
         {
           "date": "2026-12-08",
           "content": "<진도>\n1-1 L2 2.1.4~2.2.1 필수~2차\n\n<과제>\n1-1 L2 2.1.4 2차\n1-1 L2 2.1.4 학습지(26.12.08)",
+          "score": null,
+          "comment": ""
+        },
+        {
+          "date": "2026-12-10",
+          "content": "<진도>\n1-1 L2 1단원평가\n1-1 1단원 그린챌린지(26.12.10)",
           "score": null,
           "comment": ""
         }
