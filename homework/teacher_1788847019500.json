@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-10T06:58:12.524Z",
+  "updatedAt": "2026-12-10T06:59:22.329Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -2005,7 +2005,7 @@
           "date": "2026-12-08",
           "content": "1단원 계산 연습 풀어오기",
           "score": "90",
-          "comment": ""
+          "comment": "채점 안해옴"
         }
       ]
     },
