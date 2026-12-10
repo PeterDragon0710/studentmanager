@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-10T10:01:56.663Z",
+  "updatedAt": "2026-12-10T10:47:05.417Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -3357,8 +3357,8 @@
         {
           "date": "2026-12-08",
           "content": "2-2 교재 둘다 마무리",
-          "score": null,
-          "comment": ""
+          "score": "과제안함",
+          "comment": "이유없음"
         }
       ]
     },
