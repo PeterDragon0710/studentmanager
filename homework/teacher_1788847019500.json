@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-10T07:36:42.277Z",
+  "updatedAt": "2026-12-10T08:01:53.088Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -2042,6 +2042,12 @@
           "content": "1단원 계산 연습 풀어오기",
           "score": "90",
           "comment": "채점 안해옴"
+        },
+        {
+          "date": "2026-12-10",
+          "content": "TOMA 연습, 2.1.1, 2.1.2 개념학습, 개념유형, 필수예제",
+          "score": null,
+          "comment": ""
         }
       ]
     },
