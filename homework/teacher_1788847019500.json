@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-10T08:01:53.088Z",
+  "updatedAt": "2026-12-10T09:58:28.023Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -2265,7 +2265,7 @@
         {
           "date": "2026-12-08",
           "content": "x",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -2490,7 +2490,7 @@
         {
           "date": "2026-12-08",
           "content": "3-2 마무리",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -2715,7 +2715,7 @@
         {
           "date": "2026-12-08",
           "content": "프린트, 교과서 질문 만들기",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -2928,7 +2928,7 @@
         {
           "date": "2026-12-08",
           "content": "프린트, 교과서 질문 만들기",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -3129,7 +3129,7 @@
         {
           "date": "2026-12-08",
           "content": "프린트, 교과서 질문 만들기",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
