@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-11T05:02:02.697Z",
+  "updatedAt": "2026-12-11T06:40:53.898Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -36,7 +36,7 @@
         {
           "date": "2026-12-09",
           "content": "1단원 연습 프린트",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -267,7 +267,7 @@
         {
           "date": "2026-12-09",
           "content": "6단원 마무리",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -474,7 +474,7 @@
         {
           "date": "2026-12-09",
           "content": "5단원 마무리, 5단원 복습 프린트",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -650,8 +650,8 @@
         },
         {
           "date": "2026-12-09",
-          "content": "5.1.2 개념학습, 개념유형",
-          "score": null,
+          "content": "5.2.2 개념학습, 개념유형",
+          "score": "100",
           "comment": ""
         }
       ]
