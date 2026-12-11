@@ -1,6 +1,6 @@
 {
   "teacherName": "안재우",
-  "updatedAt": "2026-12-11T11:11:15.092Z",
+  "updatedAt": "2026-12-11T12:53:02.964Z",
   "students": [
     {
       "linkId": "stu_lpymedwcmttq751b",
@@ -5239,7 +5239,7 @@
           "date": "2026-12-07",
           "content": "기출문제(2025)",
           "score": "과제안함",
-          "comment": ""
+          "comment": "X"
         }
       ]
     },
