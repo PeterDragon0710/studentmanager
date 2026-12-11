@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-11T06:48:29.061Z",
+  "updatedAt": "2026-12-11T07:56:38.547Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -37,6 +37,12 @@
           "date": "2026-12-09",
           "content": "1단원 연습 프린트",
           "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-11",
+          "content": "1단원 그린챌린지, 1단원 프린트",
+          "score": null,
           "comment": ""
         }
       ]
@@ -269,6 +275,12 @@
           "content": "6단원 마무리",
           "score": "100",
           "comment": ""
+        },
+        {
+          "date": "2026-12-11",
+          "content": "학기테스트대비",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -476,6 +488,12 @@
           "content": "5단원 마무리, 5단원 복습 프린트",
           "score": "100",
           "comment": ""
+        },
+        {
+          "date": "2026-12-11",
+          "content": "6.1.2 2차학습, 6.2.1 필수예제",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -652,6 +670,12 @@
           "date": "2026-12-09",
           "content": "5.2.2 개념학습, 개념유형",
           "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-11",
+          "content": "5단원 마무리, 4~5단원 그린챌린지",
+          "score": null,
           "comment": ""
         }
       ]
