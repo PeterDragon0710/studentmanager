@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-11T10:00:38.454Z",
+  "updatedAt": "2026-12-11T10:03:20.045Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -908,6 +908,12 @@
           "content": "프린트",
           "score": "100",
           "comment": ""
+        },
+        {
+          "date": "2026-12-11",
+          "content": "50문제 개념 점검",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -1144,6 +1150,12 @@
           "date": "2026-12-09",
           "content": "프린트",
           "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-11",
+          "content": "50문제 개념 점검",
+          "score": null,
           "comment": ""
         }
       ]
