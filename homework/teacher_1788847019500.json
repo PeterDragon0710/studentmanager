@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-11T12:57:35.495Z",
+  "updatedAt": "2026-12-12T05:31:57.717Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -2538,6 +2538,12 @@
         {
           "date": "2026-12-10",
           "content": "프린트 다 풀어오기",
+          "score": null,
+          "comment": ""
+        },
+        {
+          "date": "2026-12-12",
+          "content": "교과서 프린트 질문",
           "score": null,
           "comment": ""
         }
