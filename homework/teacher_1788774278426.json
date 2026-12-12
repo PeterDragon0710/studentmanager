@@ -1,6 +1,6 @@
 {
   "teacherName": "정용수",
-  "updatedAt": "2026-12-11T10:03:19.251Z",
+  "updatedAt": "2026-12-12T01:47:24.320Z",
   "students": [
     {
       "linkId": "stu_budn3pjimttn4ocr",
@@ -1305,7 +1305,7 @@
         {
           "date": "2026-12-10",
           "content": "7회차 5개/",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -1506,7 +1506,7 @@
         {
           "date": "2026-12-10",
           "content": "7회차 5개/",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -1941,7 +1941,7 @@
         {
           "date": "2026-12-10",
           "content": "7회차 5개/",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -2154,7 +2154,7 @@
         {
           "date": "2026-12-10",
           "content": "7회차 5개/",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
