@@ -1,6 +1,6 @@
 {
   "teacherName": "안재우",
-  "updatedAt": "2026-12-12T00:05:50.268Z",
+  "updatedAt": "2026-12-12T00:58:00.372Z",
   "students": [
     {
       "linkId": "stu_lpymedwcmttq751b",
@@ -4389,7 +4389,7 @@
         {
           "date": "2026-12-10",
           "content": "2.2.3~2.2.4 개념영상,개념유형",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
