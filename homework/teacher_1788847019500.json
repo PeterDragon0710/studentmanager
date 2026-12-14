@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-12T05:31:57.717Z",
+  "updatedAt": "2026-12-14T05:00:10.889Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -912,6 +912,12 @@
         {
           "date": "2026-12-11",
           "content": "50문제 개념 점검",
+          "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-12",
+          "content": "4단원 도수분포표까지 풀어오기",
           "score": null,
           "comment": ""
         }
@@ -1155,6 +1161,12 @@
         {
           "date": "2026-12-11",
           "content": "50문제 개념 점검",
+          "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-12",
+          "content": "4단원 도수분포표까지 풀어오기",
           "score": null,
           "comment": ""
         }
