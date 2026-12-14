@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-14T06:45:33.198Z",
+  "updatedAt": "2026-12-14T08:02:37.931Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -43,6 +43,12 @@
           "date": "2026-12-11",
           "content": "1단원 그린챌린지, 1단원 프린트",
           "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-14",
+          "content": "TOMA 대비 1차, 2.1.1 1차학습까지",
+          "score": null,
           "comment": ""
         }
       ]
@@ -281,6 +287,12 @@
           "content": "학기테스트대비",
           "score": "100",
           "comment": ""
+        },
+        {
+          "date": "2026-12-14",
+          "content": "TOMA 대비 1차, 1.1.1 필수예제",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -494,6 +506,12 @@
           "content": "6.1.2 2차학습, 6.2.1 필수예제",
           "score": "100",
           "comment": ""
+        },
+        {
+          "date": "2026-12-14",
+          "content": "TOMA 대비 1차, 1~6단원 그린챌린지",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -677,6 +695,12 @@
           "content": "5단원 마무리, 4~5단원 그린챌린지",
           "score": "70",
           "comment": "미지참 학원 끝나는 대로 인증샷 보내기로함."
+        },
+        {
+          "date": "2026-12-14",
+          "content": "TOMA 대비 1차",
+          "score": null,
+          "comment": ""
         }
       ]
     },
