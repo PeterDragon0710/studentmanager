@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-14T05:03:01.193Z",
+  "updatedAt": "2026-12-14T06:45:33.198Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -42,7 +42,7 @@
         {
           "date": "2026-12-11",
           "content": "1단원 그린챌린지, 1단원 프린트",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -492,7 +492,7 @@
         {
           "date": "2026-12-11",
           "content": "6.1.2 2차학습, 6.2.1 필수예제",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -675,8 +675,8 @@
         {
           "date": "2026-12-11",
           "content": "5단원 마무리, 4~5단원 그린챌린지",
-          "score": null,
-          "comment": ""
+          "score": "70",
+          "comment": "미지참 학원 끝나는 대로 인증샷 보내기로함."
         }
       ]
     },
