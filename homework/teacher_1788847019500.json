@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-15T05:17:49.887Z",
+  "updatedAt": "2026-12-15T06:03:44.334Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -2118,7 +2118,7 @@
         {
           "date": "2026-12-10",
           "content": "TOMA 연습, 2.1.1, 2.1.2 개념학습, 개념유형, 필수예제",
-          "score": "50",
+          "score": "100",
           "comment": "TOMA는 했으나 교재 과제는 확인 안됨."
         }
       ]
