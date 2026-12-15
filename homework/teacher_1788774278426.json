@@ -1,6 +1,6 @@
 {
   "teacherName": "정용수",
-  "updatedAt": "2026-12-15T08:00:24.994Z",
+  "updatedAt": "2026-12-15T08:45:41.995Z",
   "students": [
     {
       "linkId": "stu_budn3pjimttn4ocr",
@@ -1311,7 +1311,7 @@
         {
           "date": "2026-12-12",
           "content": "7회차 전부",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -1518,7 +1518,7 @@
         {
           "date": "2026-12-12",
           "content": "7회차 전부",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -1551,7 +1551,7 @@
         {
           "date": "2026-12-12",
           "content": "7회차 전부",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -1752,7 +1752,7 @@
         {
           "date": "2026-12-12",
           "content": "3-1 교재 챙겨오기",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -1971,7 +1971,7 @@
         {
           "date": "2026-12-12",
           "content": "7회차 전부",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -2190,7 +2190,7 @@
         {
           "date": "2026-12-12",
           "content": "7회차 전부",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
