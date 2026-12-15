@@ -1,6 +1,6 @@
 {
   "teacherName": "장선영",
-  "updatedAt": "2026-12-15T06:56:17.169Z",
+  "updatedAt": "2026-12-15T07:13:20.280Z",
   "students": [
     {
       "linkId": "stu_8qsnztwfmttur04b",
@@ -1884,6 +1884,12 @@
         {
           "date": "2026-12-11",
           "content": "<진도>\n2-2 LM 2.2.2~2.2.3 1회차\n\n<과제>\n2-2 LM 2.2.4 1회차까지",
+          "score": null,
+          "comment": ""
+        },
+        {
+          "date": "2026-12-15",
+          "content": "<진도>\n2-2 LM 2.2.4 3회차까지",
           "score": null,
           "comment": ""
         }
