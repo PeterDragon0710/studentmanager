@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-15T05:04:11.678Z",
+  "updatedAt": "2026-12-15T05:08:30.042Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -1344,8 +1344,8 @@
         {
           "date": "2026-12-10",
           "content": "5.2.2 마무리, TOMA 연습",
-          "score": null,
-          "comment": ""
+          "score": "과제안함",
+          "comment": "아직 확인 안됨."
         }
       ]
     },
@@ -1674,7 +1674,7 @@
         {
           "date": "2026-12-10",
           "content": "4.1.4 2차학습까지 TOMA 연습, 4.2.1 개념학습, 개념유형",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -1920,7 +1920,7 @@
         {
           "date": "2026-12-10",
           "content": "TOMA 연습, 1~4단원 그린챌린지",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -2085,8 +2085,8 @@
         {
           "date": "2026-12-10",
           "content": "2단원그린챌린지, TOMA 연습",
-          "score": null,
-          "comment": ""
+          "score": "80",
+          "comment": "TOMA 성취도 낮음"
         }
       ]
     },
@@ -2118,8 +2118,8 @@
         {
           "date": "2026-12-10",
           "content": "TOMA 연습, 2.1.1, 2.1.2 개념학습, 개념유형, 필수예제",
-          "score": null,
-          "comment": ""
+          "score": "50",
+          "comment": "TOMA는 했으나 교재 과제는 확인 안됨."
         }
       ]
     },
