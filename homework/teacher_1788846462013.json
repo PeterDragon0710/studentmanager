@@ -1,6 +1,6 @@
 {
   "teacherName": "장선영",
-  "updatedAt": "2026-12-15T07:55:36.015Z",
+  "updatedAt": "2026-12-15T08:03:27.685Z",
   "students": [
     {
       "linkId": "stu_8qsnztwfmttur04b",
@@ -2319,7 +2319,7 @@
         {
           "date": "2026-12-04",
           "content": "<진도>\n3-2 함소유 진도(26.12.03)\n\n<과제>\n함소유 과제(12.05)",
-          "score": "100",
+          "score": null,
           "comment": ""
         }
       ]
