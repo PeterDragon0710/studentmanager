@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-15T06:03:44.334Z",
+  "updatedAt": "2026-12-15T07:18:01.424Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -1344,7 +1344,7 @@
         {
           "date": "2026-12-10",
           "content": "5.2.2 마무리, TOMA 연습",
-          "score": "과제안함",
+          "score": "80",
           "comment": "아직 확인 안됨."
         }
       ]
