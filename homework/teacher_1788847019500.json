@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-15T08:04:07.441Z",
+  "updatedAt": "2026-12-15T09:52:18.881Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -2387,6 +2387,12 @@
           "content": "x",
           "score": null,
           "comment": ""
+        },
+        {
+          "date": "2026-12-15",
+          "content": "2.3.2 필수예제까지",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -2624,6 +2630,12 @@
           "content": "교과서 프린트 질문",
           "score": null,
           "comment": ""
+        },
+        {
+          "date": "2026-12-15",
+          "content": "x",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -2853,6 +2865,12 @@
         {
           "date": "2026-12-10",
           "content": "x",
+          "score": null,
+          "comment": ""
+        },
+        {
+          "date": "2026-12-15",
+          "content": "개념교재 24번까지",
           "score": null,
           "comment": ""
         }
@@ -3279,6 +3297,12 @@
         {
           "date": "2026-12-10",
           "content": "x",
+          "score": null,
+          "comment": ""
+        },
+        {
+          "date": "2026-12-15",
+          "content": "개념교재 24번까지",
           "score": null,
           "comment": ""
         }
