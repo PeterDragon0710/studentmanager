@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-16T07:22:57.442Z",
+  "updatedAt": "2026-12-16T08:03:44.125Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -50,6 +50,12 @@
           "content": "TOMA 대비 1차, 2.1.1 1차학습까지",
           "score": "70",
           "comment": "웜말평가 채점 안되어있음"
+        },
+        {
+          "date": "2026-12-16",
+          "content": "TOMA 2차대비",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -293,6 +299,12 @@
           "content": "TOMA 대비 1차, 1.1.1 필수예제",
           "score": "100",
           "comment": ""
+        },
+        {
+          "date": "2026-12-16",
+          "content": "TOMA 2차대비",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -512,6 +524,12 @@
           "content": "TOMA 대비 1차, 1~6단원 그린챌린지",
           "score": "100",
           "comment": ""
+        },
+        {
+          "date": "2026-12-16",
+          "content": "TOMA 2차대비",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -700,6 +718,12 @@
           "date": "2026-12-14",
           "content": "TOMA 대비 1차",
           "score": "90",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-16",
+          "content": "TOMA 2차대비",
+          "score": null,
           "comment": ""
         }
       ]
