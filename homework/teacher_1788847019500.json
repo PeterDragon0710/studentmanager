@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-16T08:03:44.125Z",
+  "updatedAt": "2026-12-16T09:32:19.079Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -3114,6 +3114,12 @@
         {
           "date": "2026-12-10",
           "content": "x",
+          "score": null,
+          "comment": ""
+        },
+        {
+          "date": "2026-12-16",
+          "content": "1.1.2 개념학습, 1.1.1 1차~2차학습",
           "score": null,
           "comment": ""
         }
