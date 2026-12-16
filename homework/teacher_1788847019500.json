@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-16T05:46:49.531Z",
+  "updatedAt": "2026-12-16T07:22:57.442Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -510,7 +510,7 @@
         {
           "date": "2026-12-14",
           "content": "TOMA 대비 1차, 1~6단원 그린챌린지",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -699,7 +699,7 @@
         {
           "date": "2026-12-14",
           "content": "TOMA 대비 1차",
-          "score": null,
+          "score": "90",
           "comment": ""
         }
       ]
