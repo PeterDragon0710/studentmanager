@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-16T05:03:03.649Z",
+  "updatedAt": "2026-12-16T05:46:49.531Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -48,8 +48,8 @@
         {
           "date": "2026-12-14",
           "content": "TOMA 대비 1차, 2.1.1 1차학습까지",
-          "score": null,
-          "comment": ""
+          "score": "70",
+          "comment": "웜말평가 채점 안되어있음"
         }
       ]
     },
@@ -291,7 +291,7 @@
         {
           "date": "2026-12-14",
           "content": "TOMA 대비 1차, 1.1.1 필수예제",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
