@@ -1,6 +1,6 @@
 {
   "teacherName": "장선영",
-  "updatedAt": "2026-12-18T08:05:17.026Z",
+  "updatedAt": "2026-12-18T09:58:47.636Z",
   "students": [
     {
       "linkId": "stu_8qsnztwfmttur04b",
@@ -168,6 +168,27 @@
         {
           "date": "2026-12-02",
           "content": "<과제>\n1-2 내신대비교재 학교시험(다면체 1~2회차) 발상노트\n1-2 내신대비교재 학교시험(겉넓이 부피 1~2회차)",
+          "score": null,
+          "comment": ""
+        },
+        {
+          "date": "2026-12-18",
+          "content": "<과제>\n2-1 개념 1.1.2~1.2.1 개념영상 및 개념유형",
+          "score": null,
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "linkId": "stu_jr65e4drmxstftxw",
+      "name": "주예나",
+      "day": "월수금",
+      "part": "2부",
+      "school": "다원중",
+      "records": [
+        {
+          "date": "2026-12-18",
+          "content": "<과제>\n2-1 개념 1.1.1~1.1.2 개념영상 및 개념유형",
           "score": null,
           "comment": ""
         }
