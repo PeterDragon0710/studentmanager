@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-18T05:03:12.743Z",
+  "updatedAt": "2026-12-18T07:41:22.161Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -528,7 +528,7 @@
         {
           "date": "2026-12-16",
           "content": "TOMA 2차대비",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -724,7 +724,7 @@
           "date": "2026-12-16",
           "content": "TOMA 2차대비",
           "score": null,
-          "comment": ""
+          "comment": "미지참"
         }
       ]
     },
