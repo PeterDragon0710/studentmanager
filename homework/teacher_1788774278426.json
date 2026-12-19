@@ -1,6 +1,6 @@
 {
   "teacherName": "정용수",
-  "updatedAt": "2026-12-17T10:03:05.489Z",
+  "updatedAt": "2026-12-19T01:56:02.107Z",
   "students": [
     {
       "linkId": "stu_budn3pjimttn4ocr",
@@ -1313,6 +1313,12 @@
           "content": "7회차 전부",
           "score": "100",
           "comment": ""
+        },
+        {
+          "date": "2026-12-19",
+          "content": "일차함수 모르는 부분 영상강의 들어오기/\n개념테스트 예정/",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -1520,6 +1526,12 @@
           "content": "7회차 전부",
           "score": "100",
           "comment": ""
+        },
+        {
+          "date": "2026-12-19",
+          "content": "새교재 1.1.2까지 개념준비",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -1552,6 +1564,12 @@
           "date": "2026-12-12",
           "content": "7회차 전부",
           "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-19",
+          "content": "새교재 1.1.2까지 개념준비",
+          "score": null,
           "comment": ""
         }
       ]
@@ -1753,6 +1771,12 @@
           "date": "2026-12-12",
           "content": "3-1 교재 챙겨오기",
           "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-19",
+          "content": "1.2.4 개념듣기/",
+          "score": null,
           "comment": ""
         }
       ]
@@ -1972,6 +1996,12 @@
           "date": "2026-12-12",
           "content": "7회차 전부",
           "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-19",
+          "content": "새교재 1.1.2까지 개념준비",
+          "score": null,
           "comment": ""
         }
       ]
