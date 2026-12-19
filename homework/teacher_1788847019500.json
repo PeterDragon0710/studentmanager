@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-19T04:07:41.550Z",
+  "updatedAt": "2026-12-19T04:37:50.819Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -747,7 +747,7 @@
         {
           "date": "2026-12-18",
           "content": "6.1.1 필수예제~2차학습",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
