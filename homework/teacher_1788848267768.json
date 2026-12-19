@@ -1,6 +1,6 @@
 {
   "teacherName": "안재우",
-  "updatedAt": "2026-12-18T09:54:02.147Z",
+  "updatedAt": "2026-12-19T01:26:01.793Z",
   "students": [
     {
       "linkId": "stu_lpymedwcmttq751b",
@@ -4044,6 +4044,12 @@
         {
           "date": "2026-12-17",
           "content": "과제프린트(2단원 복습) / 월말평가대비2",
+          "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-19",
+          "content": "TOMA 연습2회",
           "score": null,
           "comment": ""
         }
@@ -4950,6 +4956,12 @@
         {
           "date": "2026-12-17",
           "content": "2.2.3 (2차학습) / 과제프린트(추가연습) / 월말평가대비2",
+          "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-19",
+          "content": "TOMA 연습2회",
           "score": null,
           "comment": ""
         }
@@ -5193,6 +5205,12 @@
         {
           "date": "2026-12-17",
           "content": "1.1.1~1.1.2 (1차, 2차학습) / 월말평가대비2",
+          "score": "80",
+          "comment": "1.1.2 미완료(1차, 2차학습)"
+        },
+        {
+          "date": "2026-12-19",
+          "content": "TOMA 연습2회 / 1.1.2 (1차, 2차학습)",
           "score": null,
           "comment": ""
         }
