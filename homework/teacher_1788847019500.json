@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-19T00:29:22.824Z",
+  "updatedAt": "2026-12-19T01:53:26.435Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -2726,6 +2726,12 @@
           "content": "x",
           "score": "100",
           "comment": ""
+        },
+        {
+          "date": "2026-12-19",
+          "content": "1.2.1 2차학습마무리, 1.2.2 개념학습",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -3188,6 +3194,12 @@
           "content": "1.1.2 개념학습, 1.1.1 1차~2차학습",
           "score": "50",
           "comment": "개념 안들어옴"
+        },
+        {
+          "date": "2026-12-19",
+          "content": "1.1.2 필수~2차학습, 1.2.1 개념학습",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -3400,6 +3412,12 @@
           "date": "2026-12-15",
           "content": "개념교재 24번까지",
           "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-19",
+          "content": "1단원 마무리",
+          "score": null,
           "comment": ""
         }
       ]
