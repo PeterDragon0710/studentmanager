@@ -1,6 +1,6 @@
 {
   "teacherName": "안재우",
-  "updatedAt": "2026-12-21T05:02:26.767Z",
+  "updatedAt": "2026-12-21T07:45:52.308Z",
   "students": [
     {
       "linkId": "stu_lpymedwcmttq751b",
@@ -252,6 +252,12 @@
         {
           "date": "2026-12-18",
           "content": "TOMA 연습2회",
+          "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-21",
+          "content": "4.2.1~4.2.2 (2차학습)",
           "score": null,
           "comment": ""
         }
@@ -507,6 +513,12 @@
         {
           "date": "2026-12-18",
           "content": "TOMA 연습2회",
+          "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-21",
+          "content": "3.2.2 개념영상,개념유형 / 3단원 그린챌린지 전체(직접 도전)",
           "score": null,
           "comment": ""
         }
@@ -756,6 +768,12 @@
         {
           "date": "2026-12-18",
           "content": "TOMA 연습2회",
+          "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-21",
+          "content": "3.2.1~3.2.2 개념영상,개념유형",
           "score": null,
           "comment": ""
         }
@@ -1011,6 +1029,12 @@
         {
           "date": "2026-12-18",
           "content": "TOMA 연습2회",
+          "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-21",
+          "content": "3.2.1~3.2.2 개념영상,개념유형",
           "score": null,
           "comment": ""
         }
@@ -1260,6 +1284,12 @@
         {
           "date": "2026-12-18",
           "content": "TOMA 연습2회",
+          "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-21",
+          "content": "과제프린트(4.1.1~4.1.4 복습) / 4.2.1~4.2.2 개념영상,개념유형 (4.2.2는 L2 수업 들어가서 영상만 시청)",
           "score": null,
           "comment": ""
         }
@@ -1509,6 +1539,12 @@
         {
           "date": "2026-12-18",
           "content": "TOMA 연습2회",
+          "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-21",
+          "content": "과제프린트 (1~3단원 복습)",
           "score": null,
           "comment": ""
         }
@@ -1752,6 +1788,12 @@
         {
           "date": "2026-12-18",
           "content": "TOMA 연습2회",
+          "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-21",
+          "content": "과제프린트(1~3단원 그린챌린지)",
           "score": null,
           "comment": ""
         }
@@ -1995,6 +2037,12 @@
         {
           "date": "2026-12-18",
           "content": "TOMA 연습2회",
+          "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-21",
+          "content": "과제프린트(1~6단원 그린챌린지)",
           "score": null,
           "comment": ""
         }
