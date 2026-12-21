@@ -1,6 +1,6 @@
 {
   "teacherName": "안재우",
-  "updatedAt": "2026-12-21T08:02:26.416Z",
+  "updatedAt": "2026-12-21T08:22:51.511Z",
   "students": [
     {
       "linkId": "stu_lpymedwcmttq751b",
@@ -2286,7 +2286,7 @@
         {
           "date": "2026-12-18",
           "content": "TOMA연습2회",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -2541,7 +2541,7 @@
         {
           "date": "2026-12-18",
           "content": "TOMA연습2회",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -2802,7 +2802,7 @@
         {
           "date": "2026-12-18",
           "content": "TOMA연습2회",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -3057,7 +3057,7 @@
         {
           "date": "2026-12-18",
           "content": "과제프린트(1~3단원 복습) / TOMA연습2회",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -3312,7 +3312,7 @@
         {
           "date": "2026-12-18",
           "content": "TOMA연습2회",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -3561,7 +3561,7 @@
         {
           "date": "2026-12-18",
           "content": "TOMA연습2회",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -3612,7 +3612,7 @@
         {
           "date": "2026-12-18",
           "content": "TOMA연습2회",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
