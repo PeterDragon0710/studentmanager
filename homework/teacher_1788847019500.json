@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-21T05:03:14.942Z",
+  "updatedAt": "2026-12-21T06:42:56.434Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -60,7 +60,7 @@
         {
           "date": "2026-12-18",
           "content": "2.1.2 2차학습, 프린트",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -546,7 +546,7 @@
         {
           "date": "2026-12-18",
           "content": "1.1.2 2차학습까지, 1.1.3 개념학습, 필수예제",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
