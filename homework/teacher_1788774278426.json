@@ -1,6 +1,6 @@
 {
   "teacherName": "정용수",
-  "updatedAt": "2026-12-21T08:02:24.144Z",
+  "updatedAt": "2026-12-21T09:32:27.548Z",
   "students": [
     {
       "linkId": "stu_budn3pjimttn4ocr",
@@ -228,6 +228,12 @@
         {
           "date": "2026-12-07",
           "content": "7회차 5개 풀어오기",
+          "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-21",
+          "content": "2.1.2까지 개념준비/",
           "score": null,
           "comment": ""
         }
@@ -459,6 +465,12 @@
         {
           "date": "2026-12-07",
           "content": "7회차 5개 풀어오기",
+          "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-21",
+          "content": "3.2.1은 2차까지/3.2.2 개념준비/",
           "score": null,
           "comment": ""
         }
@@ -696,6 +708,12 @@
         {
           "date": "2026-12-07",
           "content": "7회차 5개 풀어오기",
+          "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-21",
+          "content": "1.1.1은 2차까지/1.1.2는 개념준비/",
           "score": null,
           "comment": ""
         }
@@ -921,6 +939,12 @@
         {
           "date": "2026-12-07",
           "content": "7회차 5개 풀어오기",
+          "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-21",
+          "content": "2.7.1 1차 풀어오기/",
           "score": null,
           "comment": ""
         }
@@ -1104,6 +1128,12 @@
         {
           "date": "2026-12-07",
           "content": "7회차 5개 풀어오기",
+          "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-21",
+          "content": "1.1.2까지 개념준비 및 필수예제 풀어오기/",
           "score": null,
           "comment": ""
         }
