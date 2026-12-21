@@ -1,6 +1,6 @@
 {
   "teacherName": "장선영",
-  "updatedAt": "2026-12-19T02:10:08.341Z",
+  "updatedAt": "2026-12-21T05:23:42.426Z",
   "students": [
     {
       "linkId": "stu_8qsnztwfmttur04b",
@@ -180,7 +180,7 @@
       ]
     },
     {
-      "linkId": "stu_7ygttaw2mxts4yb4",
+      "linkId": "stu_7qtvt0k3mxwtxjt6",
       "name": "주예나",
       "day": "월수금",
       "part": "2부",
@@ -2969,6 +2969,12 @@
           "content": "<과제>\n2-2 내신대비교재 학교시험(경우의 수) 발상노트\n2-2 내신대비교재 학교시험(확률 1회차)",
           "score": null,
           "comment": ""
+        },
+        {
+          "date": "2026-12-19",
+          "content": "<과제>\n3-1 개념 1.1.1~1.1.3 개념영상 및 개념유형",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -3048,6 +3054,12 @@
         {
           "date": "2026-12-02",
           "content": "<과제>\n2-2 내신대비교재 학교시험(경우의 수) 발상노트\n2-2 내신대비교재 학교시험(확률 1회차)",
+          "score": null,
+          "comment": ""
+        },
+        {
+          "date": "2026-12-19",
+          "content": "<과제>\n3-1 개념 1.1.1~1.1.3 개념영상 및 개념유형",
           "score": null,
           "comment": ""
         }
