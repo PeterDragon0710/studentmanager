@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-22T08:03:06.405Z",
+  "updatedAt": "2026-12-22T10:02:09.494Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -2555,6 +2555,12 @@
           "content": "2.3.2 필수예제까지",
           "score": null,
           "comment": ""
+        },
+        {
+          "date": "2026-12-22",
+          "content": "2.3.3 2차학습, 2.3.4 필수예제",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -2804,6 +2810,12 @@
           "content": "1.2.1 2차학습마무리, 1.2.2 개념학습",
           "score": null,
           "comment": ""
+        },
+        {
+          "date": "2026-12-22",
+          "content": "1.2.2 2차학습 마무리, 1.2.3 개념학습, 필수예제",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -3047,6 +3059,12 @@
           "content": "L1 : 22번까지\n개념 교재:15번까지, 순환소수를 분수로 바꾸기 개념 공부",
           "score": null,
           "comment": ""
+        },
+        {
+          "date": "2026-12-22",
+          "content": "개념:24번까지\nL!교재:44번까지",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -3278,6 +3296,12 @@
           "content": "1.1.2 필수~2차학습, 1.2.1 개념학습",
           "score": null,
           "comment": ""
+        },
+        {
+          "date": "2026-12-22",
+          "content": "1.2.1 마무리, 1.2.2 개념학습",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -3495,6 +3519,12 @@
         {
           "date": "2026-12-19",
           "content": "개념교재: 24번까지\nL1: 44번까지",
+          "score": null,
+          "comment": ""
+        },
+        {
+          "date": "2026-12-22",
+          "content": "L1: 66번까지",
           "score": null,
           "comment": ""
         }
