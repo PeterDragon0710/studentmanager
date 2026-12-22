@@ -1,6 +1,6 @@
 {
   "teacherName": "정용수",
-  "updatedAt": "2026-12-22T08:03:33.586Z",
+  "updatedAt": "2026-12-22T09:42:53.854Z",
   "students": [
     {
       "linkId": "stu_budn3pjimttn4ocr",
@@ -1347,7 +1347,7 @@
         {
           "date": "2026-12-19",
           "content": "일차함수 모르는 부분 영상강의 들어오기/\n개념테스트 예정/",
-          "score": null,
+          "score": "90",
           "comment": ""
         }
       ]
@@ -1560,8 +1560,8 @@
         {
           "date": "2026-12-19",
           "content": "새교재 1.1.2까지 개념준비",
-          "score": null,
-          "comment": ""
+          "score": "70",
+          "comment": "개념 살짝 미흡"
         }
       ]
     },
@@ -1599,8 +1599,8 @@
         {
           "date": "2026-12-19",
           "content": "새교재 1.1.2까지 개념준비",
-          "score": null,
-          "comment": ""
+          "score": "70",
+          "comment": "개념 살짝 미흡"
         }
       ]
     },
@@ -1806,8 +1806,8 @@
         {
           "date": "2026-12-19",
           "content": "1.2.4 개념듣기/",
-          "score": null,
-          "comment": ""
+          "score": "70",
+          "comment": "개념 누락"
         }
       ]
     },
@@ -2031,8 +2031,8 @@
         {
           "date": "2026-12-19",
           "content": "새교재 1.1.2까지 개념준비",
-          "score": null,
-          "comment": ""
+          "score": "70",
+          "comment": "순환소수 살짝 아쉬움."
         }
       ]
     },
@@ -2256,8 +2256,8 @@
         {
           "date": "2026-12-19",
           "content": "프린트 풀어오기",
-          "score": null,
-          "comment": ""
+          "score": "60",
+          "comment": "문제풀이 미흡"
         }
       ]
     },
