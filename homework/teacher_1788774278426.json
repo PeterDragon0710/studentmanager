@@ -1,6 +1,6 @@
 {
   "teacherName": "정용수",
-  "updatedAt": "2026-12-22T09:42:53.854Z",
+  "updatedAt": "2026-12-22T09:49:49.592Z",
   "students": [
     {
       "linkId": "stu_budn3pjimttn4ocr",
@@ -1349,6 +1349,12 @@
           "content": "일차함수 모르는 부분 영상강의 들어오기/\n개념테스트 예정/",
           "score": "90",
           "comment": ""
+        },
+        {
+          "date": "2026-12-22",
+          "content": "3.3.2까지 1차만/",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -1562,6 +1568,12 @@
           "content": "새교재 1.1.2까지 개념준비",
           "score": "70",
           "comment": "개념 살짝 미흡"
+        },
+        {
+          "date": "2026-12-22",
+          "content": "1.1.2까지 필수,1차까지/",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -1601,6 +1613,12 @@
           "content": "새교재 1.1.2까지 개념준비",
           "score": "70",
           "comment": "개념 살짝 미흡"
+        },
+        {
+          "date": "2026-12-22",
+          "content": "1.1.2까지 필수,1차까지/",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -1808,6 +1826,12 @@
           "content": "1.2.4 개념듣기/",
           "score": "70",
           "comment": "개념 누락"
+        },
+        {
+          "date": "2026-12-22",
+          "content": "1.2.4는 2차까지/1단원평가/",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -2033,6 +2057,12 @@
           "content": "새교재 1.1.2까지 개념준비",
           "score": "70",
           "comment": "순환소수 살짝 아쉬움."
+        },
+        {
+          "date": "2026-12-22",
+          "content": "1.1.2까지 필수,1차까지/",
+          "score": null,
+          "comment": ""
         }
       ]
     },
@@ -2258,6 +2288,12 @@
           "content": "프린트 풀어오기",
           "score": "60",
           "comment": "문제풀이 미흡"
+        },
+        {
+          "date": "2026-12-22",
+          "content": "3단원 재시 이어서/대비 프린트/",
+          "score": null,
+          "comment": ""
         }
       ]
     },
