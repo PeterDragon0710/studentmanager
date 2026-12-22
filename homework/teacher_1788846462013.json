@@ -1,6 +1,6 @@
 {
   "teacherName": "장선영",
-  "updatedAt": "2026-12-22T08:02:11.469Z",
+  "updatedAt": "2026-12-22T09:25:37.820Z",
   "students": [
     {
       "linkId": "stu_8qsnztwfmttur04b",
@@ -1587,7 +1587,7 @@
         {
           "date": "2026-12-18",
           "content": "<진도>\n1-1 L2 1.3.1 필수~2차\n\n<과제>\n월말평가 대비",
-          "score": null,
+          "score": "100",
           "comment": ""
         },
         {
@@ -1812,7 +1812,7 @@
         {
           "date": "2026-12-18",
           "content": "<진도>\n1-1 L3 1.4.2 필수~1차\n\n<과제>\n월말평가 대비",
-          "score": null,
+          "score": "100",
           "comment": ""
         },
         {
@@ -2526,7 +2526,7 @@
         {
           "date": "2026-12-18",
           "content": "<진도>\n3-2 L1 5.2.1 함소유 진도\n\n<과제>\n월말평가 대비",
-          "score": null,
+          "score": "100",
           "comment": ""
         },
         {
