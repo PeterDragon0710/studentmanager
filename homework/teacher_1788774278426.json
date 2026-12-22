@@ -1,6 +1,6 @@
 {
   "teacherName": "정용수",
-  "updatedAt": "2026-12-22T05:23:39.047Z",
+  "updatedAt": "2026-12-22T08:03:33.586Z",
   "students": [
     {
       "linkId": "stu_budn3pjimttn4ocr",
@@ -2251,6 +2251,12 @@
           "date": "2026-12-12",
           "content": "7회차 전부",
           "score": "100",
+          "comment": ""
+        },
+        {
+          "date": "2026-12-19",
+          "content": "프린트 풀어오기",
+          "score": null,
           "comment": ""
         }
       ]
