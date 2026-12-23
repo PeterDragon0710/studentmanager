@@ -1,6 +1,6 @@
 {
   "teacherName": "장선영",
-  "updatedAt": "2026-12-23T05:11:31.275Z",
+  "updatedAt": "2026-12-23T05:12:31.138Z",
   "students": [
     {
       "linkId": "stu_8qsnztwfmttur04b",
@@ -2745,93 +2745,6 @@
         {
           "date": "2026-12-22",
           "content": "<진도>\n1-1 L2 2.3.1 1차~2차\n\n<과제>\n월말평가 대비(2)",
-          "score": null,
-          "comment": ""
-        }
-      ]
-    },
-    {
-      "linkId": "stu_r8ugdklbmv6oe3j3",
-      "name": "차승준",
-      "day": "화목",
-      "part": "3부",
-      "school": "한백중",
-      "records": [
-        {
-          "date": "2026-10-13",
-          "content": "<과제>\n[중등3-2] 시험대비 기출유형(통계) 15번까지\n[중등3-2] 시험대비 기출유형(발상노트)",
-          "score": "100",
-          "comment": ""
-        },
-        {
-          "date": "2026-11-24",
-          "content": "<과제>\n1-1 3월 모의고사 (쌍둥이)",
-          "score": "100",
-          "comment": ""
-        },
-        {
-          "date": "2026-11-27",
-          "content": "<과제>\nWEEKLY 공수1 320p 확인유제~변형문제\n마플교과서 유형편 공수1 320p까지",
-          "score": null,
-          "comment": ""
-        }
-      ]
-    },
-    {
-      "linkId": "stu_goizlhvzmv6oe9on",
-      "name": "최영민",
-      "day": "화목",
-      "part": "3부",
-      "school": "한백중",
-      "records": [
-        {
-          "date": "2026-10-13",
-          "content": "<과제>\n[중등3-2] 시험대비 기출유형(통계) 15번까지\n[중등3-2] 시험대비 기출유형(발상노트)",
-          "score": "100",
-          "comment": ""
-        },
-        {
-          "date": "2026-11-24",
-          "content": "<과제>\n1-1 3월 모의고사 (쌍둥이)",
-          "score": null,
-          "comment": ""
-        },
-        {
-          "date": "2026-11-27",
-          "content": "<과제>\nWEEKLY 공수1 320p 확인유제~변형문제\n마플교과서 유형편 공수1 320p까지",
-          "score": null,
-          "comment": ""
-        }
-      ]
-    },
-    {
-      "linkId": "stu_8cflbbfcmv694b0r",
-      "name": "최지율",
-      "day": "화목",
-      "part": "3부",
-      "school": "한백중",
-      "records": [
-        {
-          "date": "2026-10-08",
-          "content": "<진도>\n[중등3-2] 시험대비 기출유형(원주각)\n\n<과제>\n[중등3-2] 시험대비 기출유형(원주각)\n[중등3-2] 시험대비 기출유형(발상노트)\n[중등3-2] 과제 1회차",
-          "score": "100",
-          "comment": ""
-        },
-        {
-          "date": "2026-10-13",
-          "content": "<과제>\n[중등3-2] 시험대비 기출유형(통계) 15번까지\n[중등3-2] 시험대비 기출유형(발상노트)",
-          "score": "100",
-          "comment": ""
-        },
-        {
-          "date": "2026-11-24",
-          "content": "<과제>\n1-1 3월 모의고사 (쌍둥이)",
-          "score": "100",
-          "comment": ""
-        },
-        {
-          "date": "2026-11-27",
-          "content": "<과제>\nWEEKLY 공수1 320p 확인유제~변형문제\n마플교과서 유형편 공수1 320p까지",
           "score": null,
           "comment": ""
         }
