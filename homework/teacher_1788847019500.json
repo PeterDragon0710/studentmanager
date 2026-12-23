@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-23T11:19:30.966Z",
+  "updatedAt": "2026-12-23T12:01:39.604Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -333,7 +333,7 @@
         {
           "date": "2026-12-23",
           "content": "2.2.1, 2.2.2 개념학습, 개념유형, 필수예제",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
