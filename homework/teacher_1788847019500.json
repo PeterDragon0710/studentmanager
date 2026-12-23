@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-23T10:03:52.775Z",
+  "updatedAt": "2026-12-23T11:19:30.966Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -3549,7 +3549,7 @@
         {
           "date": "2026-12-19",
           "content": "개념교재: 24번까지\nL1: 44번까지",
-          "score": null,
+          "score": "과제안함",
           "comment": ""
         },
         {
