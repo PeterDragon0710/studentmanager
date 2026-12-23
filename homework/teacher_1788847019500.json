@@ -1,6 +1,6 @@
 {
   "teacherName": "이찬희",
-  "updatedAt": "2026-12-23T05:01:51.038Z",
+  "updatedAt": "2026-12-23T05:08:58.005Z",
   "students": [
     {
       "linkId": "stu_98w6j2iamx8nx7zb",
@@ -1275,8 +1275,8 @@
         {
           "date": "2026-12-21",
           "content": "1.1.4 개념공부, 필수예제",
-          "score": null,
-          "comment": ""
+          "score": "100",
+          "comment": "필수예제 확인 필요"
         }
       ]
     },
