@@ -1,6 +1,6 @@
 {
   "teacherName": "정용수",
-  "updatedAt": "2026-12-24T05:00:48.975Z",
+  "updatedAt": "2026-12-24T08:04:27.354Z",
   "students": [
     {
       "linkId": "stu_budn3pjimttn4ocr",
@@ -1383,8 +1383,8 @@
         {
           "date": "2026-12-22",
           "content": "3.3.2까지 1차만/",
-          "score": null,
-          "comment": ""
+          "score": "90",
+          "comment": "오답유사 안됨"
         }
       ]
     },
@@ -1602,8 +1602,8 @@
         {
           "date": "2026-12-22",
           "content": "1.1.2까지 필수,1차까지/",
-          "score": null,
-          "comment": ""
+          "score": "70",
+          "comment": "오답유사 안됨"
         }
       ]
     },
@@ -2091,7 +2091,7 @@
         {
           "date": "2026-12-22",
           "content": "1.1.2까지 필수,1차까지/",
-          "score": null,
+          "score": "100",
           "comment": ""
         }
       ]
@@ -2322,8 +2322,8 @@
         {
           "date": "2026-12-22",
           "content": "3단원 재시 이어서/대비 프린트/",
-          "score": null,
-          "comment": ""
+          "score": "과제안함",
+          "comment": "과제분실"
         }
       ]
     },
